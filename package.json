@@ -1,0 +1,26 @@
+{
+  "name": "marketconnect",
+  "version": "1.0.0",
+  "description": "MarketConnect — Online Classifieds Portal for Buying and Selling with Side-by-Side Product Comparison (MERN Stack)",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "server": "npm --prefix server start",
+    "server:dev": "npm --prefix server run dev",
+    "seed": "npm --prefix server run seed",
+    "build": "npm --prefix client run build",
+    "client": "npm --prefix client run dev"
+  },
+  "keywords": [
+    "classifieds",
+    "marketplace",
+    "comparison",
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "node"
+  ],
+  "author": "MarketConnect Engineering Team",
+  "license": "MIT"
+}
